@@ -1,0 +1,5 @@
+SoraPiece loadstring usage:
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/abyss_shadows/SoraPiece/main/SoraPiece.lua"))()
+
+Note: Host the file at the GitHub raw URL above or replace the URL with your own raw file location.
